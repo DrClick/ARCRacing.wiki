@@ -1,0 +1,1 @@
+To get started you will need a Traxxas RC Car available [here](https://www.amazon.com/Traxxas-58034-1-Slash-Ready-Race/dp/B00OK3A33M/ref=sr_1_1?s=toys-and-games&ie=UTF8&qid=1481829773&sr=1-1&keywords=traxxas+slash)
